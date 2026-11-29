@@ -15,11 +15,11 @@
             "id": 40556106,
             "language": "C++",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-28T01:26:49Z",
-            "open_issues": 2741,
+            "last_commit": "2026-11-28T14:17:46Z",
+            "open_issues": 2740,
             "owner": "wazuh",
             "repo": "wazuh",
-            "stars": 17943,
+            "stars": 17951,
             "topics": [
               "cloud-security",
               "compliance",
@@ -58,10 +58,10 @@
             "language": "C++",
             "license": "NOASSERTION",
             "last_commit": "2026-11-26T14:02:41Z",
-            "open_issues": 261,
+            "open_issues": 262,
             "owner": "zeek",
             "repo": "zeek",
-            "stars": 8293,
+            "stars": 8295,
             "topics": [
               "bro",
               "dfir",
@@ -88,10 +88,10 @@
             "language": "PHP",
             "license": "AGPL-3.0",
             "last_commit": "2026-11-28T09:59:11Z",
-            "open_issues": 2982,
+            "open_issues": 2983,
             "owner": "MISP",
             "repo": "MISP",
-            "stars": 6713,
+            "stars": 6714,
             "topics": [
               "cti",
               "cybersecurity",
@@ -172,10 +172,10 @@
             "language": "Go",
             "license": "NOASSERTION",
             "last_commit": "2026-11-27T05:49:14Z",
-            "open_issues": 65,
+            "open_issues": 67,
             "owner": "Velocidex",
             "repo": "velociraptor",
-            "stars": 4527,
+            "stars": 4529,
             "topics": [
               "digital-forensics",
               "endpoint-discovery",
@@ -374,7 +374,7 @@
             "open_issues": 41,
             "owner": "Karib0u",
             "repo": "rustinel",
-            "stars": 544,
+            "stars": 545,
             "topics": [
               "blue-team",
               "detection-engineering",
@@ -666,7 +666,7 @@
                 "open_issues": 6,
                 "owner": "teoseller",
                 "repo": "osquery-attck",
-                "stars": 812,
+                "stars": 813,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:34:26.006Z"
@@ -775,7 +775,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T10:50:02.245Z",
+    "last_updated": "2026-11-29T10:56:46.203Z",
     "original_repository_info": {
       "archived": false,
       "description": "Collection of tool you need to have in your Endpoint Detection and Response arsenal",
